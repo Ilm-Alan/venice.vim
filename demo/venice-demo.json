@@ -1,0 +1,59 @@
+{
+  "theme": {
+    "name": "venice",
+    "background": "#0e1415",
+    "foreground": "#d7dbc7",
+    "accents": {
+      "venice": "#89a35f",
+      "leaf": "#a8c46a",
+      "sage": "#b7c78e",
+      "olive": "#78885d",
+      "gold": "#d9b56d",
+      "orange": "#d08a3d",
+      "danger": "#c46b5c"
+    }
+  },
+  "editor": {
+    "lineNumbers": true,
+    "relativeNumbers": false,
+    "cursorLine": true,
+    "termguicolors": true,
+    "tabSize": 2
+  },
+  "highlights": [
+    {
+      "group": "Keyword",
+      "role": "structure",
+      "enabled": true,
+      "weight": "normal"
+    },
+    {
+      "group": "Function",
+      "role": "content",
+      "enabled": true,
+      "weight": "normal"
+    },
+    {
+      "group": "Constant",
+      "role": "accent",
+      "enabled": true,
+      "weight": "normal"
+    }
+  ],
+  "examples": {
+    "numbers": [0, 1, 2, 3.14, -42, 1200],
+    "booleans": [true, false],
+    "nullValue": null,
+    "paths": {
+      "themeFile": "/Users/alan/.vim/colors/venice.vim",
+      "demoMarkdown": "/Users/alan/Desktop/venice-demo.md",
+      "demoTypeScript": "/Users/alan/Desktop/venice-demo.ts",
+      "demoPython": "/Users/alan/Desktop/venice-demo.py"
+    },
+    "notes": [
+      "Check how braces and brackets read.",
+      "Check whether commas disappear too much.",
+      "Check if strings feel distinct from values."
+    ]
+  }
+}
